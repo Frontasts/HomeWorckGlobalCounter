@@ -25,7 +25,7 @@ namespace HomeWorckGlobalCounter
 
         public string GetInfo()
         {
-            return $"Объект:{_name}, создан: {_instanceCount} раз";
+            return $"Объект:{_name}, всего: {_instanceCount}";
         }
     }
 }
