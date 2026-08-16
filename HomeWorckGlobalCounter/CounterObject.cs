@@ -18,6 +18,11 @@ namespace HomeWorckGlobalCounter
             _instanceCount = _instanceCount + 1;
         }
 
+        public static int GetInstanceCount()
+        {
+            return _instanceCount;
+        }
+
         public string GetInfo()
         {
             return $"Объект:{_name}, создан: {_instanceCount} раз";
